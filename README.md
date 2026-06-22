@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Benjamin Omondi
 
-<!--
-**Champion-ben/Champion-ben** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- I'm currently learning A.I at the IYF academy SSN 11.
+- I'm interested in learning and understanding A.I.
+- I'm looking to collaborate on A.I classes for me to sharpen my skills.
 
-Here are some ideas to get you started:
+## Skills I'm Building
+- Git and GitHub
+- machine language, python, c
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- Git Bash—learning and executing Git commands [https://github.com/Champion-ben/Introduction-class.git]
+
+## How to Reach Me
+- Email: omondibenjamin58@gmail.com
+- LinkedIn: [working on it]
+```
+Add my profile README
